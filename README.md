@@ -1,6 +1,3 @@
-<img width="602" height="1338" alt="Screenshot 2026-12-22 at 4 38 07 pm" src="https://github.com/user-attachments/assets/ccbb8dc2-6094-4cfb-b2f2-86556405720f" />
-<img width="602" height="1338" alt="Screenshot 2026-12-22 at 4 37 52 pm" src="https://github.com/user-attachments/assets/1dab236f-eaec-4895-bbf3-d946b2e77efe" />
-<img width="602" height="1338" alt="Screenshot 2026-12-22 at 4 36 38 pm" src="https://github.com/user-attachments/assets/3c42db64-1821-445f-9060-a1c2853a2314" />
 # Mental Wellness App
 
 A Flutter mobile app that gives users a free, private, preliminary psychological self-assessment.
@@ -49,8 +46,10 @@ flutter run
 ```
 
 ## Screenshots
+<img width="602" height="1338" alt="Screenshot 2026-12-22 at 4 38 07 pm" src="https://github.com/user-attachments/assets/4109beb7-c415-473b-a6fd-a60f09affe17" />
+<img width="602" height="1338" alt="Screenshot 2026-12-22 at 4 37 52 pm" src="https://github.com/user-attachments/assets/85729e92-cbd5-429d-91e5-563e7d680392" />
+<img width="602" height="1338" alt="Screenshot 2026-12-22 at 4 36 38 pm" src="https://github.com/user-attachments/assets/fe8bcfb5-c84a-4eb7-9d2e-afcebede9532" />
 
-(Drag your screenshots here)
 
 ## Author
 
