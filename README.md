@@ -1,16 +1,54 @@
-# mental_wellness
+# Mental Wellness App
 
-A new Flutter project.
+A Flutter mobile app that gives users a free, private, preliminary psychological self-assessment.
+Graduation project for the B.Sc. in Information Technology and Computing, Arab Open University (2026).
+
+> This app is an initial screening tool. It does not provide a medical diagnosis.
+
+## Features
+
+- Account registration and login
+- Choose from a list of psychological assessments
+- Answer a short questionnaire and get an immediate result
+- Assessment history with past results
+- Account management (edit account, change password)
+- Onboarding and splash screens
+
+## Tech Stack
+
+- **Flutter** and **Dart**
+- **BLoC** for state management
+- **SQLite** for local data storage
+- **JSON** files for assessment questions
+- **Decision Tree**-based assessment logic
+
+## Project Structure
+
+```
+lib/
+├── core/        # database, security, services, theme, shared widgets
+└── features/    # auth, account, assessments, history, home, onboarding, splash
+```
+
+## Development Process
+
+Built following the Waterfall model: requirements analysis, UML design (use case, activity, sequence, ER and class diagrams), implementation, and white-box and black-box testing on an Android device.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+Requirements: Flutter SDK and Android Studio (or an Android device/emulator).
 
-A few resources to get you started if this is your first Flutter project:
+```
+git clone https://github.com/AhmedElkordy14/Mental-Wellness-App.git
+cd Mental-Wellness-App
+flutter pub get
+flutter run
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Screenshots
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+(Drag your screenshots here)
+
+## Author
+
+Ahmed Elkordy – [LinkedIn](https://linkedin.com/in/AhmedElkordy14)
