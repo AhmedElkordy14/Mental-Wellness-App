@@ -1,0 +1,2136 @@
+{
+  "schema_version": 1,
+  "language": "en",
+  "source_file": "Questions 2.docx",
+  "answer_options": [
+    {
+      "value": "Y",
+      "label": "Yes"
+    },
+    {
+      "value": "N",
+      "label": "No"
+    }
+  ],
+  "scoring": {
+    "method": "pattern_match_percentage",
+    "formula": "100 * matched_condition_answers / scorable_answered_questions",
+    "require_all_questions_answered": true,
+    "exclude_identical_columns": true,
+    "exclude_wildcard_answers": true,
+    "zero_scorable_result": null,
+    "classification_thresholds": null,
+    "status": "unvalidated",
+    "note": "Pattern similarity only, not a disease probability or diagnosis. No clinical classification thresholds have been configured. Source result labels are preserved for traceability only and must not be displayed as diagnoses."
+  },
+  "assessments": [
+    {
+      "id": "alcohol",
+      "version": 1,
+      "title": "Alcohol",
+      "source_heading": "نتائج اختبار الكحول Alcohol",
+      "source_columns": {
+        "condition": "S1",
+        "comparison": "S3"
+      },
+      "questions": [
+        {
+          "id": "alcohol_q001",
+          "order": 1,
+          "text": "Do you feel he is a normal drinker? (“normal” - drink as much or less than most other people)",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "alcohol_q002",
+          "order": 2,
+          "text": "Have he ever before awakened the morning and found that he could not remember a part of the last night?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "alcohol_q003",
+          "order": 3,
+          "text": "Have he ever gotten into trouble at work a lot lately without a serious reasons?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "alcohol_q004",
+          "order": 4,
+          "text": "Have he lost a job lately in suspicious way?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "alcohol_q005",
+          "order": 5,
+          "text": "Have he ever neglected his obligations, family or his work for 2 or more days in a row?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "alcohol_q006",
+          "order": 6,
+          "text": "Have he ever gone to any doctor, social worker, clergyman, or mental health clinic for help with any emotional problem in which acting suspicious lately was part of the  problem?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "N",
+          "is_scorable": false,
+          "exclusion_reason": "identical_columns"
+        },
+        {
+          "id": "alcohol_q007",
+          "order": 7,
+          "text": "Does any relative or close friend ever worry or complain about his behavior lately?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "alcohol_q008",
+          "order": 8,
+          "text": "Do he feel guilty a lot about what is he doing now?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "alcohol_q009",
+          "order": 9,
+          "text": "Have he ever gotten into physical fights although it is weird from him?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "alcohol_q010",
+          "order": 10,
+          "text": "Has he ever created problems between his near relative or close friend because of his behavior?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "alcohol_q011",
+          "order": 11,
+          "text": "Have he ever lost friends because of his behavior lately?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "alcohol_q012",
+          "order": 12,
+          "text": "Have he ever been hospitalized for he is unaware?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "alcohol_q013",
+          "order": 13,
+          "text": "Have he ever been told that he have liver trouble such as cirrhosis?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "alcohol_q014",
+          "order": 14,
+          "text": "Lately, have he ever had delirium tremens (D.T.’s), severe shaking, or visual/auditory hallucinations?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "Y",
+          "is_scorable": false,
+          "exclusion_reason": "identical_columns"
+        },
+        {
+          "id": "alcohol_q015",
+          "order": 15,
+          "text": "Has he ever been entered to a psychiatric ward?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        }
+      ],
+      "source_result_labels": {
+        "condition": "100 % alcoholic",
+        "comparison": "Normal"
+      },
+      "question_count": 15,
+      "scorable_question_count": 13
+    },
+    {
+      "id": "cocaine",
+      "version": 1,
+      "title": "Cocaine",
+      "source_heading": "نتائج اختبار الكوكائين Cocaine",
+      "source_columns": {
+        "condition": "State 1",
+        "comparison": "State 3"
+      },
+      "questions": [
+        {
+          "id": "cocaine_q001",
+          "order": 1,
+          "text": "Do he  frequently use cocaine in large amounts whenever it is available?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "cocaine_q002",
+          "order": 2,
+          "text": "Do he experience withdrawals such as fatigue, sleep disturbances, anxiety or depression if he stays at home a lot lately?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "cocaine_q003",
+          "order": 3,
+          "text": "Have he ever consulted a healthcare professional to help him?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "cocaine_q004",
+          "order": 4,
+          "text": "Have he continually neglected any family responsibility or other obligation lately?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "cocaine_q005",
+          "order": 5,
+          "text": "Have he ever been arrested lately without telling you why?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "cocaine_q006",
+          "order": 6,
+          "text": "lately, have he experienced paranoia, hallucinations, delusions or seizures?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "cocaine_q007",
+          "order": 7,
+          "text": "lately, have he had an issue with weight loss?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "cocaine_q008",
+          "order": 8,
+          "text": "Have he ever gone to the hospital because of using some weird medicine?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "cocaine_q009",
+          "order": 9,
+          "text": "Do he feel restless most of the time?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "cocaine_q010",
+          "order": 10,
+          "text": "Are he sensitive to touch, light, or sound?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "Y",
+          "is_scorable": false,
+          "exclusion_reason": "identical_columns"
+        },
+        {
+          "id": "cocaine_q011",
+          "order": 11,
+          "text": "Do he feel that his appetite is low and he don't like to eat?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "cocaine_q012",
+          "order": 12,
+          "text": "Do he feel that he have lost the sense of smell?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        }
+      ],
+      "source_result_labels": {
+        "condition": "99% addicted",
+        "comparison": "normal"
+      },
+      "question_count": 12,
+      "scorable_question_count": 11
+    },
+    {
+      "id": "heroin",
+      "version": 1,
+      "title": "Heroin",
+      "source_heading": "اختبار الهيروئين heroin",
+      "source_columns": {
+        "condition": "State 1",
+        "comparison": "State 3"
+      },
+      "questions": [
+        {
+          "id": "heroin_q001",
+          "order": 1,
+          "text": "Do he frequently use heroin in large amounts whenever it is available?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "heroin_q002",
+          "order": 2,
+          "text": "Do he experience withdrawals such as agitation, anxiety, aches, insomnia or sweating when you he stays at home a lot?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "heroin_q003",
+          "order": 3,
+          "text": "Have he ever experienced cramping, diarrhea, nausea or vomiting when he stays at home lately?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "heroin_q004",
+          "order": 4,
+          "text": "Have he ever consulted a professional to aid him?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "Y",
+          "is_scorable": false,
+          "exclusion_reason": "identical_columns"
+        },
+        {
+          "id": "heroin_q005",
+          "order": 5,
+          "text": "Have he gotten in trouble at work lately because of his behavior?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "heroin_q006",
+          "order": 6,
+          "text": "Have he lost his friends because of his behavior?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "heroin_q007",
+          "order": 7,
+          "text": "Have he neglected family or other personal obligations a lot?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "Y",
+          "is_scorable": false,
+          "exclusion_reason": "identical_columns"
+        },
+        {
+          "id": "heroin_q008",
+          "order": 8,
+          "text": "Do he feel he have less interest in his social life or other hobbies?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "heroin_q009",
+          "order": 9,
+          "text": "lately, have he experienced dry mouth, erratic behavior, fatigue or loss of memory?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "Y",
+          "is_scorable": false,
+          "exclusion_reason": "identical_columns"
+        },
+        {
+          "id": "heroin_q010",
+          "order": 10,
+          "text": "Lately, have he had any heart problems, infections, pneumonia or problems with his liver?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "N",
+          "is_scorable": false,
+          "exclusion_reason": "identical_columns"
+        },
+        {
+          "id": "heroin_q011",
+          "order": 11,
+          "text": "Have he gone to the hospital because of using weird medicine?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "heroin_q012",
+          "order": 12,
+          "text": "Do he spend large amounts of time thinking about using heroin or any other drugs or finding ways to obtain them?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "heroin_q013",
+          "order": 13,
+          "text": "do he have anxiety and an easy feeling most of the time?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "Y",
+          "is_scorable": false,
+          "exclusion_reason": "identical_columns"
+        },
+        {
+          "id": "heroin_q014",
+          "order": 14,
+          "text": "Does his mood swing and moves from one state to another incidentally?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "Y",
+          "is_scorable": false,
+          "exclusion_reason": "identical_columns"
+        },
+        {
+          "id": "heroin_q015",
+          "order": 15,
+          "text": "Do he feel hostile towards the others?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        }
+      ],
+      "source_result_labels": {
+        "condition": "99% addicted",
+        "comparison": "0 %\nNormal"
+      },
+      "question_count": 15,
+      "scorable_question_count": 9
+    },
+    {
+      "id": "stress",
+      "version": 1,
+      "title": "Stress",
+      "source_heading": "اختبار مرض الضغط النفسي stress",
+      "source_columns": {
+        "condition": "State 1",
+        "comparison": "State 2"
+      },
+      "questions": [
+        {
+          "id": "stress_q001",
+          "order": 1,
+          "text": "Do you have a transfer in work or any new assignment?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "stress_q002",
+          "order": 2,
+          "text": "Do you have anxiety most of the time?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "stress_q003",
+          "order": 3,
+          "text": "Are you nervous most of the time?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "stress_q004",
+          "order": 4,
+          "text": "Do you have headache or dizziness?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "stress_q005",
+          "order": 5,
+          "text": "Do you feel that you heart beats fast?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "stress_q006",
+          "order": 6,
+          "text": "Do you have any sexual concerns or problems?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "stress_q007",
+          "order": 7,
+          "text": "Are you able to concentrate on your work and on the other things?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "stress_q008",
+          "order": 8,
+          "text": "Are you able to take decisions easily?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "stress_q009",
+          "order": 9,
+          "text": "Do you have continuous fatigue?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "stress_q010",
+          "order": 10,
+          "text": "Are you always anxious?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "stress_q011",
+          "order": 11,
+          "text": "Do you face the problem of forgetting things?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "stress_q012",
+          "order": 12,
+          "text": "Is there any difficulty in sleeping?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        }
+      ],
+      "source_result_labels": {
+        "condition": "100 %",
+        "comparison": "5%"
+      },
+      "question_count": 12,
+      "scorable_question_count": 12
+    },
+    {
+      "id": "schizophrenia",
+      "version": 1,
+      "title": "Schizophrenia",
+      "source_heading": "اختبار مرض انفصام الشخصية  Schizophrenia",
+      "source_columns": {
+        "condition": "State 1",
+        "comparison": "State 2"
+      },
+      "questions": [
+        {
+          "id": "schizophrenia_q001",
+          "order": 1,
+          "text": "Do you have continuous illusions?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizophrenia_q002",
+          "order": 2,
+          "text": "Do you usually hear inexistent voices?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizophrenia_q003",
+          "order": 3,
+          "text": "Do you imagine that you talk some people who are not really existing?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizophrenia_q004",
+          "order": 4,
+          "text": "Do you feel that your sentences are not logically connected?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizophrenia_q005",
+          "order": 5,
+          "text": "Do you feel that you are unable to distinguish between thought and the real thoughts?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizophrenia_q006",
+          "order": 6,
+          "text": "Do you have confusion in your thoughts?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizophrenia_q007",
+          "order": 7,
+          "text": "Do you feel that your thoughts are under control of someone else?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizophrenia_q008",
+          "order": 8,
+          "text": "Do you feel that your thoughts are given to you and they are not your thoughts?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizophrenia_q009",
+          "order": 9,
+          "text": "Are you able to concentrate in a normal way?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizophrenia_q010",
+          "order": 10,
+          "text": "Do you feel that you don't like to practice your usual activities?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizophrenia_q011",
+          "order": 11,
+          "text": "Have you changed your sleeping habits?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizophrenia_q012",
+          "order": 12,
+          "text": "Do you feel that you are not comfortable with people?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizophrenia_q013",
+          "order": 13,
+          "text": "Do you feel that you are unable to work by your own?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizophrenia_q014",
+          "order": 14,
+          "text": "Do you have the desire to kill yourself?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizophrenia_q015",
+          "order": 15,
+          "text": "Do you have difficulty in thinking?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        }
+      ],
+      "source_result_labels": {
+        "condition": "99 %",
+        "comparison": "5%"
+      },
+      "question_count": 15,
+      "scorable_question_count": 15
+    },
+    {
+      "id": "bipolar_disorder",
+      "version": 1,
+      "title": "Bipolar disorder",
+      "source_heading": "اختبار مرض الاضطراب ثنائي القطب  bipolar disorder",
+      "source_columns": {
+        "condition": "State 1",
+        "comparison": "State 3"
+      },
+      "questions": [
+        {
+          "id": "bipolar_disorder_q001",
+          "order": 1,
+          "text": "Do you feel sad most of the time?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "bipolar_disorder_q002",
+          "order": 2,
+          "text": "Do you have unusual emotion?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "bipolar_disorder_q003",
+          "order": 3,
+          "text": "Do you feel that you don't have energy or unable to do any job?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "bipolar_disorder_q004",
+          "order": 4,
+          "text": "Do you feel that you are unable to concentrate in general?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "bipolar_disorder_q005",
+          "order": 5,
+          "text": "Have you lost interest in your daily activities?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "bipolar_disorder_q006",
+          "order": 6,
+          "text": "Do you feel that you are pessimistic and that nothing will work fine?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "bipolar_disorder_q007",
+          "order": 7,
+          "text": "Do you have less self-esteem?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "bipolar_disorder_q008",
+          "order": 8,
+          "text": "Did you lose the confidence of yourself?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "bipolar_disorder_q009",
+          "order": 9,
+          "text": "Do you have disordered thinking or disordered thought?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "bipolar_disorder_q010",
+          "order": 10,
+          "text": "Do you have difficulty in sleeping?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "bipolar_disorder_q011",
+          "order": 11,
+          "text": "Do you wake up early in the morning?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "bipolar_disorder_q012",
+          "order": 12,
+          "text": "Do you have any suicidal thoughts?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "bipolar_disorder_q013",
+          "order": 13,
+          "text": "Do you have sudden feeling of happiness?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "bipolar_disorder_q014",
+          "order": 14,
+          "text": "Do you usually speak very fast?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "bipolar_disorder_q015",
+          "order": 15,
+          "text": "Do you feel that your mood changes suddenly from a state to another?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        }
+      ],
+      "source_result_labels": {
+        "condition": "100 %",
+        "comparison": "10%"
+      },
+      "question_count": 15,
+      "scorable_question_count": 15
+    },
+    {
+      "id": "depression",
+      "version": 1,
+      "title": "Depression",
+      "source_heading": "اختبار مرض الاكتئاب depression",
+      "source_columns": {
+        "condition": "State 1",
+        "comparison": "State 3"
+      },
+      "questions": [
+        {
+          "id": "depression_q001",
+          "order": 1,
+          "text": "Are you always sad?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q002",
+          "order": 2,
+          "text": "Do you feel that you are less than the other people?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q003",
+          "order": 3,
+          "text": "Are you desperate all the time?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q004",
+          "order": 4,
+          "text": "Do you always feel that you are guilty?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q005",
+          "order": 5,
+          "text": "Are you nervous all the time?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q006",
+          "order": 6,
+          "text": "Do you have difficulty in concentration?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q007",
+          "order": 7,
+          "text": "Do you have difficulty in making right decisions or decisions in general?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q008",
+          "order": 8,
+          "text": "Do you usually think of death or suicide?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q009",
+          "order": 9,
+          "text": "Do you wake up early?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q010",
+          "order": 10,
+          "text": "Do you feel that your body is heavy and you are almost unable to move?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q011",
+          "order": 11,
+          "text": "Did you lose appetite?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q012",
+          "order": 12,
+          "text": "Have lost lot of weight in short time?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q013",
+          "order": 13,
+          "text": "Do you have continues headache or pain in your muscles for no reason?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q014",
+          "order": 14,
+          "text": "Have you lost all of your sexual desire?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q015",
+          "order": 15,
+          "text": "Have you changed some of your habits which you used to do and enjoy?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q016",
+          "order": 16,
+          "text": "Do you feel that you like to stay alone and away from people?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q017",
+          "order": 17,
+          "text": "Do you feel that you are not interested in doing your assignments either in school or at work?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q018",
+          "order": 18,
+          "text": "Do you feel that you like to stay away even from your family or from your friends?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q019",
+          "order": 19,
+          "text": "Have you taken any sedatives which you think that the reduce your suffering?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "depression_q020",
+          "order": 20,
+          "text": "Have you lost all positive thoughts about futuristic plans?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        }
+      ],
+      "source_result_labels": {
+        "condition": "100 %",
+        "comparison": "Almost normal ~5%"
+      },
+      "question_count": 20,
+      "scorable_question_count": 20
+    },
+    {
+      "id": "insomnia",
+      "version": 1,
+      "title": "Insomnia",
+      "source_heading": "اختبار مرض الأرق  insomnia",
+      "source_columns": {
+        "condition": "State 1",
+        "comparison": "State 2"
+      },
+      "questions": [
+        {
+          "id": "insomnia_q001",
+          "order": 1,
+          "text": "Do you have difficulty in getting into sleeping mode?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "insomnia_q002",
+          "order": 2,
+          "text": "Do you have difficulty in sleeping again after waking up at night?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "insomnia_q003",
+          "order": 3,
+          "text": "Do you wake up in the morning before the time you specified to wake up?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "insomnia_q004",
+          "order": 4,
+          "text": "Do you feel that you are unable to move properly all the time?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "insomnia_q005",
+          "order": 5,
+          "text": "Do you feel that your mood changes from state to another in a sudden way?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "insomnia_q006",
+          "order": 6,
+          "text": "Do you have problems at work or in your study?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "insomnia_q007",
+          "order": 7,
+          "text": "Do you have problems in your social relations?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "insomnia_q008",
+          "order": 8,
+          "text": "Does this irregular sleeping affect your mode in the life?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "insomnia_q009",
+          "order": 9,
+          "text": "Do you feel that your productivity is less than before?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "insomnia_q010",
+          "order": 10,
+          "text": "Are you facing any social or financial problems?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "insomnia_q011",
+          "order": 11,
+          "text": "Do you have any idea about the cause which prevents you from sleeping?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "insomnia_q012",
+          "order": 12,
+          "text": "Have you tried to adjust or regulate your sleeping times?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "insomnia_q013",
+          "order": 13,
+          "text": "Do you have the permanent feeling that you didn't sleep well?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "insomnia_q014",
+          "order": 14,
+          "text": "Do you have difficulty in sleeping even the place where you sleep is clam and comfortable?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "insomnia_q015",
+          "order": 15,
+          "text": "Do you have short term or long term sleeping disorder?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "insomnia_q016",
+          "order": 16,
+          "text": "Do you have permanent problems at work?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        }
+      ],
+      "source_result_labels": {
+        "condition": "100 %",
+        "comparison": "5%"
+      },
+      "question_count": 16,
+      "scorable_question_count": 16
+    },
+    {
+      "id": "ocd",
+      "version": 1,
+      "title": "Obsessive-compulsive disorder",
+      "source_heading": "اختبار مرض الوسواس القهري Obsessive-compulsive disorder",
+      "source_columns": {
+        "condition": "State 1",
+        "comparison": "State 2"
+      },
+      "questions": [
+        {
+          "id": "ocd_q001",
+          "order": 1,
+          "text": "Do you have permanent fear of getting infected by diseases from handshaking with other people?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "ocd_q002",
+          "order": 2,
+          "text": "Do you have permanent doubts that you haven't locked the door when you left?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "ocd_q003",
+          "order": 3,
+          "text": "Do you always feel that you might cause accidents or hurts to people on the road?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "ocd_q004",
+          "order": 4,
+          "text": "Do you have the feeling that you might cause hurt to your children or brothers?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "ocd_q005",
+          "order": 5,
+          "text": "Do you have the desire to shout very loud in improper situations?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "ocd_q006",
+          "order": 6,
+          "text": "Do you always avoid handshaking with people?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "ocd_q007",
+          "order": 7,
+          "text": "Do you have fear of embarrassment or failure and engaging in inappropriate behavior in public ?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "ocd_q008",
+          "order": 8,
+          "text": "Do you have the fear of bad thoughts or feelings of sin?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "ocd_q009",
+          "order": 9,
+          "text": "Do you take bath more than twice or wash your hands frequently?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "ocd_q010",
+          "order": 10,
+          "text": "Do you count continuously - either silently or out loud - while doing normal daily activities?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "ocd_q011",
+          "order": 11,
+          "text": "Do you have disturbing fantasies and thoughts that do not go away and can cause sleep disturbances?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "ocd_q012",
+          "order": 12,
+          "text": "Do you feel the need to do the same tasks over and over?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "ocd_q013",
+          "order": 13,
+          "text": "Do you have the habit of collecting and keeping items of no apparent value?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        }
+      ],
+      "source_result_labels": {
+        "condition": "95%",
+        "comparison": "10%"
+      },
+      "question_count": 13,
+      "scorable_question_count": 13
+    },
+    {
+      "id": "anxiety",
+      "version": 1,
+      "title": "Anxiety",
+      "source_heading": "نتائج اختبار مرض القلق  anxiety",
+      "source_columns": {
+        "condition": "State 1",
+        "comparison": "State 2"
+      },
+      "questions": [
+        {
+          "id": "anxiety_q001",
+          "order": 1,
+          "text": "Are you afraid existing in public places or open places?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "anxiety_q002",
+          "order": 2,
+          "text": "Do you have fear of being sick or being in some medical situation?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "anxiety_q003",
+          "order": 3,
+          "text": "Do you have panic attacks?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "anxiety_q004",
+          "order": 4,
+          "text": "Do you have difficulty in breathing or chest pain when you are afraid of something?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "anxiety_q005",
+          "order": 5,
+          "text": "Do you have fear of being in social meeting?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "anxiety_q006",
+          "order": 6,
+          "text": "Do you have headache for long periods?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "anxiety_q007",
+          "order": 7,
+          "text": "Are you usually nervous or angry?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "anxiety_q008",
+          "order": 8,
+          "text": "Do you usually feel that there is lump in your throat?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "anxiety_q009",
+          "order": 9,
+          "text": "Do you feel that you are confused all the time?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "anxiety_q010",
+          "order": 10,
+          "text": "Do you feel that there is tension in your muscles?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "anxiety_q011",
+          "order": 11,
+          "text": "Do you have excessive sweating?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "anxiety_q012",
+          "order": 12,
+          "text": "Do you have shortness of breath?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "anxiety_q013",
+          "order": 13,
+          "text": "Do you feel that you are permanently anxious about your personal security?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "anxiety_q014",
+          "order": 14,
+          "text": "Have you had hard circumstances during childhood?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        }
+      ],
+      "source_result_labels": {
+        "condition": "95%",
+        "comparison": "10%"
+      },
+      "question_count": 14,
+      "scorable_question_count": 14
+    },
+    {
+      "id": "schizoid_personality_disorder",
+      "version": 1,
+      "title": "Schizoid personality disorder",
+      "source_heading": "اختبار مرض اضطراب الشخصية الفصامية Schizoid personality disorder",
+      "source_columns": {
+        "condition": "State 1",
+        "comparison": "State 2"
+      },
+      "questions": [
+        {
+          "id": "schizoid_personality_disorder_q001",
+          "order": 1,
+          "text": "Do you feel that you are socially isolated?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizoid_personality_disorder_q002",
+          "order": 2,
+          "text": "Do you feel careless all the time?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizoid_personality_disorder_q003",
+          "order": 3,
+          "text": "Do you have less interactive relations with others?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizoid_personality_disorder_q004",
+          "order": 4,
+          "text": "Do you have difficulty in expressing your feelings in front of others?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizoid_personality_disorder_q005",
+          "order": 5,
+          "text": "Do you feel that you like to do things separately and secretly ?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizoid_personality_disorder_q006",
+          "order": 6,
+          "text": "Do you have cold relations with your beloved ones?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizoid_personality_disorder_q007",
+          "order": 7,
+          "text": "Do you feel that you live in infancy life?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizoid_personality_disorder_q008",
+          "order": 8,
+          "text": "Do you always take negative situations in discussions?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizoid_personality_disorder_q009",
+          "order": 9,
+          "text": "Do you feel that you are unable to communicate with others as the other people do?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizoid_personality_disorder_q010",
+          "order": 10,
+          "text": "Do you feel that you are going to suffocate when someone intrudes your privacy?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizoid_personality_disorder_q011",
+          "order": 11,
+          "text": "Do you feel that you like to release yourself when someone interferes your personal affairs?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizoid_personality_disorder_q012",
+          "order": 12,
+          "text": "Do you feel that you are unable to be frank even with yourself?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizoid_personality_disorder_q013",
+          "order": 13,
+          "text": "Do you feel that you are able to make cultural or educational relations more than emotional relations?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizoid_personality_disorder_q014",
+          "order": 14,
+          "text": "Do you prefer to be alone if you don't make relations according to your conditions?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizoid_personality_disorder_q015",
+          "order": 15,
+          "text": "Do you feel that you are observed by others all the time?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizoid_personality_disorder_q016",
+          "order": 16,
+          "text": "Do you feel that you are creative?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizoid_personality_disorder_q017",
+          "order": 17,
+          "text": "Are you socially popular but secretly isolated?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "schizoid_personality_disorder_q018",
+          "order": 18,
+          "text": "Do you live in a fancy life?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        }
+      ],
+      "source_result_labels": {
+        "condition": "100%",
+        "comparison": "5%"
+      },
+      "question_count": 18,
+      "scorable_question_count": 18
+    },
+    {
+      "id": "parkinsons_disease",
+      "version": 1,
+      "title": "Parkinson's disease",
+      "source_heading": "نتائج اختبار داء باركنسون Parkinson's disease",
+      "source_columns": {
+        "condition": "State 1",
+        "comparison": "State 2"
+      },
+      "questions": [
+        {
+          "id": "parkinsons_disease_q001",
+          "order": 1,
+          "text": "Do you feel difficulty in realizing and recognizing things around you?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q002",
+          "order": 2,
+          "text": "Do you change your thoughts suddenly and immediately?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q003",
+          "order": 3,
+          "text": "Do you change your behavior for unknown reasons?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q004",
+          "order": 4,
+          "text": "Do you face difficulty in sleeping?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q005",
+          "order": 5,
+          "text": "Do you face lack in movement besides difficulty in movement?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q006",
+          "order": 6,
+          "text": "Do you face rigidity of movement?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q007",
+          "order": 7,
+          "text": "Does your arm have slow tremor?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q008",
+          "order": 8,
+          "text": "Do you have usually tremor in both your hands or in only one of them?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q009",
+          "order": 9,
+          "text": "Is there a special form of hand's tremor?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q010",
+          "order": 10,
+          "text": "Do you have difficulty in taking off your clothes?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q011",
+          "order": 11,
+          "text": "Do you have difficulty in moving while taking bath or while eating?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q012",
+          "order": 12,
+          "text": "Do you have the problem of Arthritis?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q013",
+          "order": 13,
+          "text": "Do you have difficulty in balancing while standing?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q014",
+          "order": 14,
+          "text": "Do you fall down frequently?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q015",
+          "order": 15,
+          "text": "Have you lost confidence of yourself?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q016",
+          "order": 16,
+          "text": "Do you have fast movement while changing your position?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q017",
+          "order": 17,
+          "text": "Is your face stable without any sadness or happiness signs?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q018",
+          "order": 18,
+          "text": "Do you face difficulty in writing?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q019",
+          "order": 19,
+          "text": "Do you feel that something passes near you every time?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q020",
+          "order": 20,
+          "text": "Do you imagine that there is someone who stands behind you or behind someone else?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q021",
+          "order": 21,
+          "text": "Does your eye move very fast?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q022",
+          "order": 22,
+          "text": "Do you face the problem of low blood pressure when you stand up?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q023",
+          "order": 23,
+          "text": "Is your vision clear and good?",
+          "answer_type": "yes_no",
+          "condition_answer": "N",
+          "comparison_answer": "Y",
+          "is_scorable": true,
+          "exclusion_reason": null
+        },
+        {
+          "id": "parkinsons_disease_q024",
+          "order": 24,
+          "text": "Do you face difficulty in smell sense?",
+          "answer_type": "yes_no",
+          "condition_answer": "Y",
+          "comparison_answer": "N",
+          "is_scorable": true,
+          "exclusion_reason": null
+        }
+      ],
+      "source_result_labels": {
+        "condition": "100%",
+        "comparison": "5%"
+      },
+      "question_count": 24,
+      "scorable_question_count": 24
+    }
+  ],
+  "assessment_count": 12,
+  "question_count": 189
+}
